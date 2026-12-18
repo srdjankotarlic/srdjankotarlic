@@ -13,7 +13,8 @@ Software for conferences, worship, live streaming and AV production on Windows a
 | [StageDeck](https://github.com/srdjankotarlic/stagedeck) | Queue PowerPoint and PDF decks and route slides and notes to separate displays. | $3 | [itch.io](https://srdjankotarlic.itch.io/stagedeck) |
 | [Kyron Studio](https://github.com/srdjankotarlic/kyron-studio) | Scrolling tickers and transparent lower-thirds video for OBS and vMix. | $5 | [itch.io](https://srdjankotarlic.itch.io/kyron-studio) |
 | [Stream Deck Mega Pack](https://github.com/srdjankotarlic/stream-deck-mega-pack) | Stream Deck plugins and icon packs for live production. | $6 | [itch.io](https://srdjankotarlic.itch.io/stream-deck-plugin-pack) |
-| [Vetromir – Shadowlands Adventures](https://github.com/srdjankotarlic/vetromir-sivi) | Adventure game. | $1 | [itch.io](https://srdjankotarlic.itch.io/vetromir-sivi) |
+| [Vetromir – Shadowlands Adventures](https://github.com/srdjankotarlic/vetromir-sivi) | Adventure game. | $10 | [itch.io](https://srdjankotarlic.itch.io/vetromir-sivi) |
+| MUU. Cable Rodeo | First-person XLR and DMX arcade game. | $9 | [itch.io](https://srdjankotarlic.itch.io/muu-cable-rodeo) |
 
 ## Free tools
 
