@@ -2,6 +2,8 @@
 
 Software for conferences, worship, live streaming and AV production on Windows and macOS.
 
+**itch.io Winter Sale 2026 (through 5 January 2027):** Save 30% on eight paid projects, or buy the full collection for $12. [Browse the sale and buy on itch.io](https://itch.io/s/242110/winter-sale-2026-live-production-tools-games?utm_source=github_profile&utm_medium=referral&utm_campaign=winter_sale_2026)
+
 ## Paid products
 
 | Product | What it does | Regular price (USD) | Get it |
